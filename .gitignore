@@ -1,0 +1,4 @@
+mycredential
+*.conf
+**/cred/**/secret/*
+!**/secret/*trackme
